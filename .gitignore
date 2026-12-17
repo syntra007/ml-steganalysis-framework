@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Large / regenerable data (download BOSSbase separately)
+data/
+*.zip
+
+# Logs and temporary output
+reports/*.log
+reports/scan_*.csv
+
+# Trained models can be large; commit them only if you want (or use Git LFS)
+models/*.joblib
+models/*.pt
+
+# Interrupted / partial checkpoints
+models/_partial/

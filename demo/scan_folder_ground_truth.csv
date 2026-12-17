@@ -1,0 +1,13 @@
+file,truth,source_image
+evidence_01.png,clean,6012.png
+evidence_02.png,clean,3149.png
+evidence_03.png,clean,7008.png
+evidence_04.png,clean,1696.png
+evidence_05.png,clean,2003.png
+evidence_06.png,clean,9129.png
+evidence_07.png,stego (lsb_0.4),2271.png
+evidence_08.png,stego (lsbm_0.4),6538.png
+evidence_09.png,stego (lsb_0.2),9958.png
+evidence_10.png,stego (lsbm_0.2),1814.png
+evidence_11.png,stego (lsb_0.1),8776.png
+evidence_12.png,stego (lsbm_0.1),4064.png
