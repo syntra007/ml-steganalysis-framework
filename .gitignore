@@ -19,3 +19,9 @@ models/*.pt
 
 # Interrupted / partial checkpoints
 models/_partial/
+
+# Personal / local-only files (kept on this PC, not pushed)
+CHECKLIST.md
+reports/run_*.txt
+reports/pytest_results.txt
+reports/manual_test_results.txt

@@ -32,7 +32,7 @@ pip install -r requirements.txt
 python main.py info
 pytest
 ```
-Then follow **[docs/USER_GUIDE.md](docs/USER_GUIDE.md)** (dataset download, training, demo) and tick off **[CHECKLIST.md](CHECKLIST.md)**.
+Then follow **[docs/USER_GUIDE.md](docs/USER_GUIDE.md)** (dataset download, training, demo).
 
 ## Project structure
 ```
@@ -56,7 +56,6 @@ Computing_Project/
   models/                 (created) trained models
   reports/                (created) logs, evaluation results, charts, scan reports
   docs/USER_GUIDE.md      step-by-step user guide
-  CHECKLIST.md            testing and submission checklist
 ```
 
 ## Scope and limitations (honest summary)
